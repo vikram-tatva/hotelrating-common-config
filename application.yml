@@ -1,0 +1,6 @@
+eureka:
+  client:
+    server-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefere-ip-address: true
